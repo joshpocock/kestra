@@ -17,7 +17,7 @@
 </template>
 
 <script>
-    import {computed, defineComponent, ref, getCurrentInstance} from "vue";
+    import {computed, defineComponent, ref} from "vue";
     import {Bar} from "vue-chartjs";
     import Utils from "../../utils/utils.js";
     import {
@@ -26,6 +26,7 @@
         getFormat,
     } from "../../utils/charts.js";
     import Logs from "../../utils/logs.js";
+    import moment from "moment";
 
     export default defineComponent({
         components: {Bar},
@@ -46,7 +47,7 @@
             },
         },
         setup(props) {
-            const moment = getCurrentInstance().appContext.config.globalProperties.$moment;
+            //const moment = getCurrentInstance().appContext.config.globalProperties.$moment;
             const chartRef = ref();
             const tooltipContent = ref("");
             const dataReady = computed(() => props.data.length > 0)
