@@ -47,7 +47,6 @@
             },
         },
         setup(props) {
-            //const moment = getCurrentInstance().appContext.config.globalProperties.$moment;
             const chartRef = ref();
             const tooltipContent = ref("");
             const dataReady = computed(() => props.data.length > 0)
